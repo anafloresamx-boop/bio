@@ -1,0 +1,78 @@
+*{
+  font-family: "Fredericka the Great", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: medium;
+}
+h1 {
+    position: static;
+    font-size: xx-large;
+}
+h2 {
+    font-size: x-large;
+}
+html {
+    background-color: #DCEAF5;
+    margin: 10px;
+}
+
+.f {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.g {
+    display: flex;
+    align-items: center;
+    gap: -30px;
+}
+.imagen1 {
+    width: 400px;
+    height: 400px;
+}
+.restspace{
+    flex: 1;
+}
+.center {
+    text-align: center;
+}
+hr {
+    color: #4F6D8C;
+}
+.img {
+    border-radius: 10px;
+}
+.logo {
+    width: 100px;
+    height: 100px;
+}
+button {
+    background-color: #DCEAF5;
+    margin-bottom: 14px;
+}
+header {
+position: sticky;
+top: 0; /* Sticks when it reaches the top of the container */
+background-color: #4F6D8C;
+padding: 10px;
+color: white;
+}       
+
+.inventada{
+    transition: transform 0.3s ease;
+}
+
+.inventada:hover{
+    transform: translateY(-8px);
+    transform: scale(1.3);
+}
+.home{
+    display: flex;
+    align-items: center;
+    gap: 1450px;
+}
+.g {
+    display: flex;
+    align-items: center;
+    gap: -30px;
+}
